@@ -1,189 +1,28 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261202",
-  "count": 8,
+  "date": "20261203",
+  "count": 1,
   "games": [
     {
-      "id": "401879222",
-      "name": "Crystal Palace at Chelsea",
-      "shortName": "CRY @ CHE",
-      "date": "2026-12-02T19:30Z",
+      "id": "401878749",
+      "name": "Fulham at Tottenham Hotspur",
+      "shortName": "FUL @ TOT",
+      "date": "2026-12-03T20:00Z",
       "state": "pre",
       "status": "Scheduled",
       "completed": false,
       "home": {
-        "id": "363",
-        "abbr": "CHE",
-        "name": "Chelsea",
+        "id": "367",
+        "abbr": "TOT",
+        "name": "Tottenham Hotspur",
         "score": "0",
         "winner": false
       },
       "away": {
-        "id": "384",
-        "abbr": "CRY",
-        "name": "Crystal Palace",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879220",
-      "name": "Nottingham Forest at Hull City",
-      "shortName": "NFO @ HUL",
-      "date": "2026-12-02T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "306",
-        "abbr": "HUL",
-        "name": "Hull City",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "393",
-        "abbr": "NFO",
-        "name": "Nottingham Forest",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879219",
-      "name": "Sunderland at Liverpool",
-      "shortName": "SUN @ LIV",
-      "date": "2026-12-02T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "364",
-        "abbr": "LIV",
-        "name": "Liverpool",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "366",
-        "abbr": "SUN",
-        "name": "Sunderland",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879218",
-      "name": "Leeds United at Manchester City",
-      "shortName": "LEE @ MNC",
-      "date": "2026-12-02T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "382",
-        "abbr": "MNC",
-        "name": "Manchester City",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "357",
-        "abbr": "LEE",
-        "name": "Leeds United",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879223",
-      "name": "Brighton & Hove Albion at AFC Bournemouth",
-      "shortName": "BHA @ BOU",
-      "date": "2026-12-02T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "349",
-        "abbr": "BOU",
-        "name": "AFC Bournemouth",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "331",
-        "abbr": "BHA",
-        "name": "Brighton & Hove Albion",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401878751",
-      "name": "Everton at Aston Villa",
-      "shortName": "EVE @ AVL",
-      "date": "2026-12-02T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "362",
-        "abbr": "AVL",
-        "name": "Aston Villa",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "368",
-        "abbr": "EVE",
-        "name": "Everton",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401878750",
-      "name": "Arsenal at Brentford",
-      "shortName": "ARS @ BRE",
-      "date": "2026-12-02T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "337",
-        "abbr": "BRE",
-        "name": "Brentford",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "359",
-        "abbr": "ARS",
-        "name": "Arsenal",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879217",
-      "name": "Manchester United at Newcastle United",
-      "shortName": "MAN @ NEW",
-      "date": "2026-12-02T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "361",
-        "abbr": "NEW",
-        "name": "Newcastle United",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "360",
-        "abbr": "MAN",
-        "name": "Manchester United",
+        "id": "370",
+        "abbr": "FUL",
+        "name": "Fulham",
         "score": "0",
         "winner": false
       }
