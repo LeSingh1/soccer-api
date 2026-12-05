@@ -1,28 +1,166 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261203",
-  "count": 1,
+  "date": "20261205",
+  "count": 7,
   "games": [
     {
-      "id": "401878749",
-      "name": "Fulham at Tottenham Hotspur",
-      "shortName": "FUL @ TOT",
-      "date": "2026-12-03T20:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
+      "id": "401879213",
+      "name": "Liverpool at Chelsea",
+      "shortName": "LIV @ CHE",
+      "date": "2026-12-05T12:30Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
       "home": {
-        "id": "367",
-        "abbr": "TOT",
-        "name": "Tottenham Hotspur",
+        "id": "363",
+        "abbr": "CHE",
+        "name": "Chelsea",
+        "score": "3",
+        "winner": true
+      },
+      "away": {
+        "id": "364",
+        "abbr": "LIV",
+        "name": "Liverpool",
+        "score": "0",
+        "winner": false
+      }
+    },
+    {
+      "id": "401879216",
+      "name": "Hull City at AFC Bournemouth",
+      "shortName": "HUL @ BOU",
+      "date": "2026-12-05T15:00Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
+      "home": {
+        "id": "349",
+        "abbr": "BOU",
+        "name": "AFC Bournemouth",
         "score": "0",
         "winner": false
       },
       "away": {
-        "id": "370",
-        "abbr": "FUL",
-        "name": "Fulham",
+        "id": "306",
+        "abbr": "HUL",
+        "name": "Hull City",
+        "score": "2",
+        "winner": true
+      }
+    },
+    {
+      "id": "401879215",
+      "name": "Crystal Palace at Aston Villa",
+      "shortName": "CRY @ AVL",
+      "date": "2026-12-05T15:00Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
+      "home": {
+        "id": "362",
+        "abbr": "AVL",
+        "name": "Aston Villa",
+        "score": "3",
+        "winner": false
+      },
+      "away": {
+        "id": "384",
+        "abbr": "CRY",
+        "name": "Crystal Palace",
+        "score": "3",
+        "winner": false
+      }
+    },
+    {
+      "id": "401879211",
+      "name": "Ipswich Town at Leeds United",
+      "shortName": "IPS @ LEE",
+      "date": "2026-12-05T15:00Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
+      "home": {
+        "id": "357",
+        "abbr": "LEE",
+        "name": "Leeds United",
+        "score": "2",
+        "winner": true
+      },
+      "away": {
+        "id": "373",
+        "abbr": "IPS",
+        "name": "Ipswich Town",
+        "score": "1",
+        "winner": false
+      }
+    },
+    {
+      "id": "401879210",
+      "name": "Coventry City at Manchester United",
+      "shortName": "COV @ MAN",
+      "date": "2026-12-05T16:35Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
+      "home": {
+        "id": "360",
+        "abbr": "MAN",
+        "name": "Manchester United",
+        "score": "3",
+        "winner": true
+      },
+      "away": {
+        "id": "388",
+        "abbr": "COV",
+        "name": "Coventry City",
+        "score": "1",
+        "winner": false
+      }
+    },
+    {
+      "id": "401878747",
+      "name": "Brighton & Hove Albion at Nottingham Forest",
+      "shortName": "BHA @ NFO",
+      "date": "2026-12-05T17:30Z",
+      "state": "post",
+      "status": "FT",
+      "completed": true,
+      "home": {
+        "id": "393",
+        "abbr": "NFO",
+        "name": "Nottingham Forest",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
+        "id": "331",
+        "abbr": "BHA",
+        "name": "Brighton & Hove Albion",
+        "score": "0",
+        "winner": false
+      }
+    },
+    {
+      "id": "401879214",
+      "name": "Manchester City at Brentford",
+      "shortName": "MNC @ BRE",
+      "date": "2026-12-05T20:00Z",
+      "state": "in",
+      "status": "26'",
+      "completed": false,
+      "home": {
+        "id": "337",
+        "abbr": "BRE",
+        "name": "Brentford",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
+        "id": "382",
+        "abbr": "MNC",
+        "name": "Manchester City",
         "score": "0",
         "winner": false
       }
