@@ -1,75 +1,98 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261206",
-  "count": 3,
+  "date": "20261212",
+  "count": 4,
   "games": [
     {
-      "id": "401879212",
-      "name": "Fulham at Everton",
-      "shortName": "FUL @ EVE",
-      "date": "2026-12-06T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
+      "id": "401879206",
+      "name": "Brentford at Fulham",
+      "shortName": "BRE @ FUL",
+      "date": "2026-12-12T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "completed": false,
       "home": {
-        "id": "368",
-        "abbr": "EVE",
-        "name": "Everton",
-        "score": "2",
-        "winner": false
-      },
-      "away": {
         "id": "370",
         "abbr": "FUL",
         "name": "Fulham",
-        "score": "2",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
+        "id": "337",
+        "abbr": "BRE",
+        "name": "Brentford",
+        "score": "0",
         "winner": false
       }
     },
     {
-      "id": "401878748",
-      "name": "Sunderland at Newcastle United",
-      "shortName": "SUN @ NEW",
-      "date": "2026-12-06T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
+      "id": "401878744",
+      "name": "Newcastle United at Ipswich Town",
+      "shortName": "NEW @ IPS",
+      "date": "2026-12-12T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "completed": false,
       "home": {
+        "id": "373",
+        "abbr": "IPS",
+        "name": "Ipswich Town",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
         "id": "361",
         "abbr": "NEW",
         "name": "Newcastle United",
         "score": "0",
         "winner": false
-      },
-      "away": {
-        "id": "366",
-        "abbr": "SUN",
-        "name": "Sunderland",
-        "score": "1",
-        "winner": true
       }
     },
     {
-      "id": "401879209",
-      "name": "Arsenal at Tottenham Hotspur",
-      "shortName": "ARS @ TOT",
-      "date": "2026-12-06T16:30Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
+      "id": "401878743",
+      "name": "Leeds United at Liverpool",
+      "shortName": "LEE @ LIV",
+      "date": "2026-12-12T15:00Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "completed": false,
       "home": {
-        "id": "367",
-        "abbr": "TOT",
-        "name": "Tottenham Hotspur",
-        "score": "1",
+        "id": "364",
+        "abbr": "LIV",
+        "name": "Liverpool",
+        "score": "0",
         "winner": false
       },
       "away": {
-        "id": "359",
-        "abbr": "ARS",
-        "name": "Arsenal",
-        "score": "1",
+        "id": "357",
+        "abbr": "LEE",
+        "name": "Leeds United",
+        "score": "0",
+        "winner": false
+      }
+    },
+    {
+      "id": "401878742",
+      "name": "Chelsea at Manchester City",
+      "shortName": "CHE @ MNC",
+      "date": "2026-12-12T17:30Z",
+      "state": "pre",
+      "status": "Scheduled",
+      "completed": false,
+      "home": {
+        "id": "382",
+        "abbr": "MNC",
+        "name": "Manchester City",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
+        "id": "363",
+        "abbr": "CHE",
+        "name": "Chelsea",
+        "score": "0",
         "winner": false
       }
     }
