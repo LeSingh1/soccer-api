@@ -9,9 +9,9 @@
       "name": "Brentford at Fulham",
       "shortName": "BRE @ FUL",
       "date": "2026-12-12T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
+      "state": "post",
+      "status": "FT",
+      "completed": true,
       "home": {
         "id": "370",
         "abbr": "FUL",
@@ -23,8 +23,8 @@
         "id": "337",
         "abbr": "BRE",
         "name": "Brentford",
-        "score": "0",
-        "winner": false
+        "score": "2",
+        "winner": true
       }
     },
     {
@@ -32,9 +32,9 @@
       "name": "Newcastle United at Ipswich Town",
       "shortName": "NEW @ IPS",
       "date": "2026-12-12T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
+      "state": "post",
+      "status": "FT",
+      "completed": true,
       "home": {
         "id": "373",
         "abbr": "IPS",
@@ -46,8 +46,8 @@
         "id": "361",
         "abbr": "NEW",
         "name": "Newcastle United",
-        "score": "0",
-        "winner": false
+        "score": "3",
+        "winner": true
       }
     },
     {
@@ -55,9 +55,9 @@
       "name": "Leeds United at Liverpool",
       "shortName": "LEE @ LIV",
       "date": "2026-12-12T15:00Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
+      "state": "post",
+      "status": "FT",
+      "completed": true,
       "home": {
         "id": "364",
         "abbr": "LIV",
@@ -78,21 +78,21 @@
       "name": "Chelsea at Manchester City",
       "shortName": "CHE @ MNC",
       "date": "2026-12-12T17:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
+      "state": "post",
+      "status": "FT",
+      "completed": true,
       "home": {
         "id": "382",
         "abbr": "MNC",
         "name": "Manchester City",
-        "score": "0",
+        "score": "3",
         "winner": false
       },
       "away": {
         "id": "363",
         "abbr": "CHE",
         "name": "Chelsea",
-        "score": "0",
+        "score": "3",
         "winner": false
       }
     }
