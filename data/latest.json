@@ -1,98 +1,29 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261220",
-  "count": 4,
+  "date": "20261221",
+  "count": 1,
   "games": [
     {
-      "id": "401878739",
-      "name": "Ipswich Town at Brighton & Hove Albion",
-      "shortName": "IPS @ BHA",
-      "date": "2026-12-20T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
-      "home": {
-        "id": "331",
-        "abbr": "BHA",
-        "name": "Brighton & Hove Albion",
-        "score": "4",
-        "winner": true
-      },
-      "away": {
-        "id": "373",
-        "abbr": "IPS",
-        "name": "Ipswich Town",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879198",
-      "name": "Everton at Nottingham Forest",
-      "shortName": "EVE @ NFO",
-      "date": "2026-12-20T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
-      "home": {
-        "id": "393",
-        "abbr": "NFO",
-        "name": "Nottingham Forest",
-        "score": "2",
-        "winner": true
-      },
-      "away": {
-        "id": "368",
-        "abbr": "EVE",
-        "name": "Everton",
-        "score": "1",
-        "winner": false
-      }
-    },
-    {
-      "id": "401878738",
-      "name": "Crystal Palace at Sunderland",
-      "shortName": "CRY @ SUN",
-      "date": "2026-12-20T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
-      "home": {
-        "id": "366",
-        "abbr": "SUN",
-        "name": "Sunderland",
-        "score": "2",
-        "winner": false
-      },
-      "away": {
-        "id": "384",
-        "abbr": "CRY",
-        "name": "Crystal Palace",
-        "score": "2",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879204",
-      "name": "Manchester United at Arsenal",
-      "shortName": "MAN @ ARS",
-      "date": "2026-12-20T16:30Z",
+      "id": "401879202",
+      "name": "Aston Villa at Chelsea",
+      "shortName": "AVL @ CHE",
+      "date": "2026-12-21T20:00Z",
       "state": "in",
-      "status": "45'+3'",
+      "status": "HT",
       "completed": false,
       "home": {
-        "id": "359",
-        "abbr": "ARS",
-        "name": "Arsenal",
-        "score": "2",
+        "id": "363",
+        "abbr": "CHE",
+        "name": "Chelsea",
+        "score": "0",
         "winner": false
       },
       "away": {
-        "id": "360",
-        "abbr": "MAN",
-        "name": "Manchester United",
-        "score": "0",
+        "id": "362",
+        "abbr": "AVL",
+        "name": "Aston Villa",
+        "score": "2",
         "winner": false
       }
     }
