@@ -1,74 +1,74 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261227",
+  "date": "20261229",
   "count": 3,
   "games": [
     {
-      "id": "401878736",
-      "name": "Chelsea at Coventry City",
-      "shortName": "CHE @ COV",
-      "date": "2026-12-27T14:00Z",
-      "state": "post",
-      "status": "FT",
-      "completed": true,
+      "id": "401879190",
+      "name": "Leeds United at Hull City",
+      "shortName": "LEE @ HUL",
+      "date": "2026-12-29T19:30Z",
+      "state": "in",
+      "status": "24'",
+      "completed": false,
       "home": {
-        "id": "388",
-        "abbr": "COV",
-        "name": "Coventry City",
+        "id": "306",
+        "abbr": "HUL",
+        "name": "Hull City",
+        "score": "0",
+        "winner": false
+      },
+      "away": {
+        "id": "357",
+        "abbr": "LEE",
+        "name": "Leeds United",
+        "score": "1",
+        "winner": false
+      }
+    },
+    {
+      "id": "401879186",
+      "name": "Brighton & Hove Albion at Tottenham Hotspur",
+      "shortName": "BHA @ TOT",
+      "date": "2026-12-29T19:30Z",
+      "state": "in",
+      "status": "25'",
+      "completed": false,
+      "home": {
+        "id": "367",
+        "abbr": "TOT",
+        "name": "Tottenham Hotspur",
         "score": "1",
         "winner": false
       },
       "away": {
-        "id": "363",
-        "abbr": "CHE",
-        "name": "Chelsea",
-        "score": "3",
-        "winner": true
-      }
-    },
-    {
-      "id": "401879195",
-      "name": "Nottingham Forest at Manchester United",
-      "shortName": "NFO @ MAN",
-      "date": "2026-12-27T16:30Z",
-      "state": "in",
-      "status": "73'",
-      "completed": false,
-      "home": {
-        "id": "360",
-        "abbr": "MAN",
-        "name": "Manchester United",
-        "score": "2",
-        "winner": false
-      },
-      "away": {
-        "id": "393",
-        "abbr": "NFO",
-        "name": "Nottingham Forest",
+        "id": "331",
+        "abbr": "BHA",
+        "name": "Brighton & Hove Albion",
         "score": "0",
         "winner": false
       }
     },
     {
-      "id": "401878735",
-      "name": "Arsenal at Crystal Palace",
-      "shortName": "ARS @ CRY",
-      "date": "2026-12-27T19:00Z",
+      "id": "401879192",
+      "name": "Manchester City at Everton",
+      "shortName": "MNC @ EVE",
+      "date": "2026-12-29T20:15Z",
       "state": "pre",
       "status": "Scheduled",
       "completed": false,
       "home": {
-        "id": "384",
-        "abbr": "CRY",
-        "name": "Crystal Palace",
+        "id": "368",
+        "abbr": "EVE",
+        "name": "Everton",
         "score": "0",
         "winner": false
       },
       "away": {
-        "id": "359",
-        "abbr": "ARS",
-        "name": "Arsenal",
+        "id": "382",
+        "abbr": "MNC",
+        "name": "Manchester City",
         "score": "0",
         "winner": false
       }
