@@ -1,166 +1,28 @@
 {
   "sport": "soccer",
   "league": "eng.1",
-  "date": "20261230",
-  "count": 7,
+  "date": "20270101",
+  "count": 1,
   "games": [
     {
-      "id": "401878730",
-      "name": "Brentford at Coventry City",
-      "shortName": "BRE @ COV",
-      "date": "2026-12-30T19:30Z",
+      "id": "401879182",
+      "name": "Everton at Leeds United",
+      "shortName": "EVE @ LEE",
+      "date": "2027-01-01T20:00Z",
       "state": "pre",
       "status": "Scheduled",
       "completed": false,
       "home": {
-        "id": "388",
-        "abbr": "COV",
-        "name": "Coventry City",
+        "id": "357",
+        "abbr": "LEE",
+        "name": "Leeds United",
         "score": "0",
         "winner": false
       },
       "away": {
-        "id": "337",
-        "abbr": "BRE",
-        "name": "Brentford",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879193",
-      "name": "AFC Bournemouth at Crystal Palace",
-      "shortName": "BOU @ CRY",
-      "date": "2026-12-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "384",
-        "abbr": "CRY",
-        "name": "Crystal Palace",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "349",
-        "abbr": "BOU",
-        "name": "AFC Bournemouth",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879191",
-      "name": "Arsenal at Fulham",
-      "shortName": "ARS @ FUL",
-      "date": "2026-12-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "370",
-        "abbr": "FUL",
-        "name": "Fulham",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "359",
-        "abbr": "ARS",
-        "name": "Arsenal",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879188",
-      "name": "Sunderland at Manchester United",
-      "shortName": "SUN @ MAN",
-      "date": "2026-12-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "360",
-        "abbr": "MAN",
-        "name": "Manchester United",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "366",
-        "abbr": "SUN",
-        "name": "Sunderland",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879187",
-      "name": "Nottingham Forest at Newcastle United",
-      "shortName": "NFO @ NEW",
-      "date": "2026-12-30T19:30Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "361",
-        "abbr": "NEW",
-        "name": "Newcastle United",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "393",
-        "abbr": "NFO",
-        "name": "Nottingham Forest",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879194",
-      "name": "Liverpool at Aston Villa",
-      "shortName": "LIV @ AVL",
-      "date": "2026-12-30T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "362",
-        "abbr": "AVL",
-        "name": "Aston Villa",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "364",
-        "abbr": "LIV",
-        "name": "Liverpool",
-        "score": "0",
-        "winner": false
-      }
-    },
-    {
-      "id": "401879189",
-      "name": "Chelsea at Ipswich Town",
-      "shortName": "CHE @ IPS",
-      "date": "2026-12-30T20:15Z",
-      "state": "pre",
-      "status": "Scheduled",
-      "completed": false,
-      "home": {
-        "id": "373",
-        "abbr": "IPS",
-        "name": "Ipswich Town",
-        "score": "0",
-        "winner": false
-      },
-      "away": {
-        "id": "363",
-        "abbr": "CHE",
-        "name": "Chelsea",
+        "id": "368",
+        "abbr": "EVE",
+        "name": "Everton",
         "score": "0",
         "winner": false
       }
